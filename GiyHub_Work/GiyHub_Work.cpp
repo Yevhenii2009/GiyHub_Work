@@ -8,19 +8,19 @@ struct Sales_data {
 };
 
 int main() {
-    const double price = 49.99;                // const + инициализация
-    int count = 3;                             // обычная переменная
-    double total = price * count;              // инициализация через выражение
+    const double price = 49.99;               
+    int count = 3;                             
+    double total = price * count;              
 
-    const int& ref = count;                    // ссылка на int
-    int* ptr = &count;                         // указатель
+    const int& ref = count;                   
+    int* ptr = &count;                        
 
-    Sales_data item;                           // свой тип (struct)
+    Sales_data item;                           
     item.bookNo = "978-5-123-45678-9";
     item.units_sold = count;
     item.revenue = total;
 
-    auto avg_price = item.revenue / item.units_sold;  // auto выводит double
+    auto avg_price = item.revenue / item.units_sold;
 
     std::cout << "Book: " << item.bookNo << "\n"
         << "Units sold: " << ref << " (через ссылку)\n"
